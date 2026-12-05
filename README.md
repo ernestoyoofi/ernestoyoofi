@@ -1,8 +1,10 @@
 # Hi!, I'm Ernestoyoofi (Yupi!)
 
-<img src="./image/purana-icon.webp" align="right" width="83" />
+<img src="./image/purana-icon.webp" align="right" width="82" />
 
 I'm a **web developer and mobile developer** (Specific on React / React Native as frontend developer), you can check what i have made. i am not only a programmer but also **a photographer** and also enjoys the world of design and editing.
+
+On the side, I might explore new things and experiment more, like I do in some of my repositories.
 
 <!-- <details>
   <summary>Techs / Tools</summary>
